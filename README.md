@@ -91,10 +91,10 @@ trades_df, total_profit = max_profit_calculations(ticker)
 
 ```
 stock-analysis-toolkit/
-├── main.py                     # Streamlit app entry point
-├── requirements.txt            # Python dependencies
 ├── README.md                   # This file
 ├── STOCKIE_slides.pdf          # copy of our presentation slides
+├── requirements.txt            # Python dependencies
+├── main.py                     # Streamlit app entry point
 └── [functions embedded in main.py]
     ├── download_stock_data()   # Data acquisition
     ├── _compute_smas()         # SMA calculation
@@ -106,6 +106,7 @@ stock-analysis-toolkit/
     └── plotly_combined_chart() # Visualization
 ```
 
+
 ## 👥 Team Contributions
 
 | Team Member | Primary Contribution |
@@ -115,6 +116,7 @@ stock-analysis-toolkit/
 | **CHIA TING HUI WILEEN** | Web Interface, Test Cases |
 | **EMMANUEL CHOW JIE WEI** | Max Profit, MACD and RSI |
 | **OLIVIA LAM XUAN EN** | SMA, Zoom, Combined Charts |
+
 
 ## 🎥 Video Presentation
 
