@@ -123,7 +123,6 @@ Watch our walkthrough of **STOCKIE** — showcasing its features, design, and re
 
 👉 [Click here to watch the presentation](https://youtu.be/z6jgK3OMkDI)
 
----
 
 👉 [Click here to view our presentation slides](https://www.canva.com/design/DAG1Lovk02k/_tNaYeriuCnV7TEaiyfi1Q/view?utm_content=DAG1Lovk02k&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h660b3dcb09)
 
