@@ -94,6 +94,7 @@ stock-analysis-toolkit/
 ├── main.py                     # Streamlit app entry point
 ├── requirements.txt            # Python dependencies
 ├── README.md                   # This file
+├── STOCKIE_slides.pdf          # copy of our presentation slides
 └── [functions embedded in main.py]
     ├── download_stock_data()   # Data acquisition
     ├── _compute_smas()         # SMA calculation
@@ -114,3 +115,11 @@ stock-analysis-toolkit/
 | **CHIA TING HUI WILEEN** | Web Interface, Test Cases |
 | **EMMANUEL CHOW JIE WEI** | Max Profit, MACD and RSI |
 | **OLIVIA LAM XUAN EN** | SMA, Zoom, Combined Charts |
+
+## 🎥 Video Presentation
+
+Watch our walkthrough of STOCKIE — showcasing its features, design, and real-time stock analysis in action.
+
+👉 https://youtu.be/z6jgK3OMkDI
+Click here to watch the presentation
+
