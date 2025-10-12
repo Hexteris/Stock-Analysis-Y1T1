@@ -119,8 +119,12 @@ stock-analysis-toolkit/
 
 ## 🎥 Video Presentation
 
-Watch our walkthrough of STOCKIE — showcasing its features, design, and real-time stock analysis in action.
+Watch our walkthrough of **STOCKIE** — showcasing its features, design, and real-time stock analysis in action.
 
-👉 https://youtu.be/z6jgK3OMkDI Click here to watch the presentation
-👉 https://www.canva.com/design/DAG1Lovk02k/_tNaYeriuCnV7TEaiyfi1Q/view?utm_content=DAG1Lovk02k&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h660b3dcb09 Click here to look at our presentation slides
+👉 [Click here to watch the presentation](https://youtu.be/z6jgK3OMkDI)
+
+---
+
+👉 [Click here to view our presentation slides](https://www.canva.com/design/DAG1Lovk02k/_tNaYeriuCnV7TEaiyfi1Q/view?utm_content=DAG1Lovk02k&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h660b3dcb09)
+
 
